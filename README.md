@@ -1,16 +1,13 @@
-## Hi there 👋
+# ¡Hola! Soy Dylan Ricardo 👋
 
-<!--
-**DyR7866GYFT/DyR7866GYFT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Mantenimiento de Sistemas Informáticos en la Institución Universitaria de Barranquilla (IUB). Mi enfoque combina la infraestructura de redes y el desarrollo de software para crear soluciones eficientes.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías y Herramientas
+- **Soporte & Redes:** Cisco CCNA (Routing & Switching), Diagnóstico TI, Cableado estructurado.
+- **Frontend:** HTML5, CSS3, JavaScript, React.js.
+- **Backend & Cloud:** Node.js, Express, Firebase (Auth, Firestore).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyecto Destacado
+Actualmente desarrollo **IUB Assistant**, un asistente virtual con IA diseñado para guiar a los estudiantes nuevos de la IUB.
+
+📫 ¿Cómo contactarme?: [Mi LinkedIn](www.linkedin.com/in/dylan-ricardo-martinez)
