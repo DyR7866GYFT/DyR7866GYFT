@@ -8,6 +8,6 @@ Soy estudiante de Mantenimiento de Sistemas Informáticos en la Institución Uni
 - **Backend & Cloud:** Node.js, Express, Firebase (Auth, Firestore).
 
 ### 🚀 Proyecto Destacado
-Actualmente desarrollo **IUB Assistant**, un asistente virtual con IA diseñado para guiar a los estudiantes nuevos de la IUB.
+Actualmente desarrollo **IUB Assistant**, un asistente virtual con IA diseñado para guiar a los estudiantes nuevos de la IUB. Entre otros mas que pueden interesarte...
 
 📫 ¿Cómo contactarme?: [Mi LinkedIn](www.linkedin.com/in/dylan-ricardo-martinez)
